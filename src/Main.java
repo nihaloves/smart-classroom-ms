@@ -144,6 +144,6 @@ public class Main {
         sessionService.addSession(session);
         sessionService.displayAllSessions();
 
-        System.out.println("\n===== SCMS FOUNDATION TEST COMPLETED =====");
+        System.out.println("\nSCMS FOUNDATION TEST COMPLETED");
     }
 }
